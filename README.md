@@ -1,5 +1,10 @@
 # Easy Roles
 
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> Use [Lockroom](https://lockroom.app/) instead: a Discord bot that gives members a role when they enter the right code, with a web dashboard. Source code: [carsso/lockroom](https://github.com/carsso/lockroom).
+
 A Discord bot for creating password-protected private channels. Users can access private channels by clicking buttons and entering the correct secret key to get the required role.
 
 ## How it works
